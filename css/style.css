@@ -230,7 +230,7 @@ h3 { font-size: 1.25rem; margin-top: 1.6em; }
 
 .back { display: inline-block; margin-bottom: 24px; text-decoration: none; }
 
-.lead { font-size: 1.15rem; color: var(--muted); max-width: 700px; }
+.lead { font-size: 1.15rem; color: var(--muted); }
 
 .facts {
   display: grid;
